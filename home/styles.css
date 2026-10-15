@@ -16,6 +16,8 @@
 
 
 
+
+
 html {
   scroll-behavior: smooth;
 }
@@ -24,7 +26,24 @@ body {
   background-color: #252222;
 }
 
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+
+
 .hero-text {
   font-family: BBH Hegarty;
   color: #f1f1f1;
+}
+
+.hero-image {
+  display: block;
+  width: min(90vw, 600px);
+  max-height: 70vh;
+  height: auto;
+  object-fit: contain;
 }
