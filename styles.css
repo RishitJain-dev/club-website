@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bartle&family=BBH+Hegarty&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap');
+
+.bbh-bogle-regular {
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bbh-hegarty-regular {
+  font-family: "BBH Hegarty", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #1a1919;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.flaglink {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: min(24vw, 220px);
+  height: auto;
+  margin-left: 6px;
+}
+
+.herologo {
+  display: block;
+  width: min(90vw, 600px);
+  height: auto;
+  margin: 0 auto;
+  margin-top: 100px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+
+
+.hero-text {
+  font-family: BBH Hegarty;
+  color: #f1f1f1;
+}
+
+.hero-image {
+  display: block;
+  width: min(90vw, 600px);
+  max-height: 70vh;
+  height: auto;
+  object-fit: contain;
+}
+
+.projects {
+  width: 100%;
+  margin: 3rem 0;
+  color: #f1f1f1;
+}
+
+.projects-heading {
+  width: min(90vw, 980px);
+  margin: 0 auto 1.5rem;
+  font-family: "BBH Hegarty", sans-serif;
+  font-weight: 100;
+  justify-content: center;
+}
+
+.carousel {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  overflow: hidden;
+  scrollbar-width: none;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-track {
+  display: flex;
+  width: max-content;
+}
+
+.carousel-track.is-animated {
+  animation: project-scroll 38s linear infinite;
+}
+
+.carousel-track.is-paused {
+  animation-play-state: paused;
+}
+
+.carousel-group {
+  display: flex;
+  gap: 1rem;
+  padding-right: 1rem;
+}
+
+.project-card {
+  flex: 0 0 clamp(230px, 24vw, 286px);
+  overflow: hidden;
+  border-radius: 14px;
+  background: #222126;
+}
+
+.project-copy {
+  min-height: 132px;
+  padding: 0.9rem 1rem 1rem;
+}
+
+.project-placeholder {
+  width: 100%;
+  aspect-ratio: 1.45;
+  background: #777;
+}
+
+.project-card h3 {
+  margin: 0 0 0.6rem;
+  font-family: "BBH Hegarty", sans-serif;
+  font-weight: 100;
+}
+
+.projectdesc,
+.projectcreator {
+  margin: 0.5rem 0;
+  color: #c4c4c4;
+}
+
+.carousel-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 1rem 1rem 0 auto;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid #777;
+  border-radius: 50%;
+  background: transparent;
+  color: #f1f1f1;
+  cursor: pointer;
+}
+
+.carousel-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.carousel-icon-play {
+  display: none;
+}
+
+.carousel-toggle.is-paused .carousel-icon-pause {
+  display: none;
+}
+
+.carousel-toggle.is-paused .carousel-icon-play {
+  display: block;
+}
+
+.carousel-toggle[hidden] {
+  display: none;
+}
+
+.carousel-toggle:hover {
+  background: transparent;
+}
+
+@keyframes project-scroll {
+  to {
+    transform: translateX(var(--scroll-distance));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-track.is-animated {
+    animation: none;
+  }
+
+  .carousel {
+    overflow-x: auto;
+  }
+
+  .carousel-toggle {
+    display: none;
+  }
+}
