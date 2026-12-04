@@ -318,6 +318,15 @@ body {
   background: #777;
 }
 
+.project-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.45;
+  background: #171717;
+  object-fit: cover;
+  transform: scale(1.08);
+}
+
 .project-card h3 {
   margin: 0 0 0.6rem;
   font-family: "BBH Hegarty", sans-serif;
@@ -328,6 +337,145 @@ body {
 .projectcreator {
   margin: 0.5rem 0;
   color: #c4c4c4;
+}
+
+.clubfilament {
+  width: min(960px, calc(100% - 32px));
+  margin: 3rem auto;
+  color: #f1f1f1;
+  font-family: sans-serif;
+}
+
+.filament-panel {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 20px;
+  background: transparent;
+}
+
+.filament-eyebrow {
+  margin: 0 0 0.7rem;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.filament-title {
+  margin: 0 0 0.9rem;
+  color: #f1f1f1;
+  font-family: "BBH Hegarty", sans-serif;
+  font-size: clamp(1.6rem, 4vw, 2.35rem);
+  font-weight: 400;
+}
+
+.filament-description,
+.filament-file-note {
+  color: #c4c4c4;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin-top: -10px;
+}
+
+.filament-file-note {
+  margin: 0.85rem 0 1.2rem;
+  font-size: 0.82rem;
+}
+
+.filament-file-note strong {
+  color: #fff;
+}
+
+.filament-request {
+  margin: 1.2rem 0 0;
+}
+
+.filament-stock {
+  padding: 1rem clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  background: transparent;
+}
+
+.filament-stock-heading,
+.filament-stock-label {
+  display: flex;
+  align-items: center;
+}
+
+.filament-stock-heading {
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.filament-stock-heading h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.filament-stock-heading > span,
+.filament-stock-note {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.72rem;
+}
+
+.filament-stock-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.filament-stock-label {
+  gap: 0.55rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.87rem;
+}
+
+.filament-stock-label strong {
+  margin-left: auto;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+
+.filament-swatch {
+  width: 0.75rem;
+  height: 0.75rem;
+  flex: none;
+  border-radius: 50%;
+  background: var(--filament-color);
+}
+
+.filament-stock-item--maroon {
+  --filament-color: #a7414d;
+}
+
+.filament-stock-item--navy {
+  --filament-color: #1a354b;
+}
+
+.filament-stock-bar {
+  height: 0.7rem;
+  overflow: hidden;
+  padding: 1px;
+  border-radius: 999px;
+  background: transparent;
+  box-sizing: border-box;
+}
+
+.filament-stock-bar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--filament-color);
+}
+
+.filament-stock-note {
+  margin: 0.9rem 0 0;
 }
 
 .faq {
@@ -552,6 +700,12 @@ hr {
     width: 64vw;
   }
 
+  .action {
+    margin-top: 0.75rem;
+    padding: 0.55rem 0.85rem;
+    font-size: clamp(0.8rem, 3.8vw, 0.95rem);
+  }
+
   .member-bubble {
     width: 44px;
   }
@@ -579,6 +733,12 @@ hr {
   .member-bubble--nathan {
     bottom: 0;
     left: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .filament-panel {
+    grid-template-columns: 1fr;
   }
 }
 
