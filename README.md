@@ -2,8 +2,7 @@
 
 A website for Wilsons Hack Club
 
-![Uploading image.png…]()
-
+<img width="1917" height="957" alt="image" src="https://github.com/user-attachments/assets/a1c5d21b-7da9-4179-9a76-f16b32edf6d2" />
 
 ### It is a static website written in:
 
