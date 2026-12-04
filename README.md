@@ -2,6 +2,9 @@
 
 A website for Wilsons Hack Club
 
+![Uploading image.png…]()
+
+
 ### It is a static website written in:
 
 - HTML
